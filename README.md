@@ -8,6 +8,8 @@ English · [简体中文](./README_CN.md)
 
 **[Download the lighthouse ZIP](./lighthouse.zip)** · [Read the entire page](./lighthouse/index.html)
 
+**[Install Genesis](./INSTALL.md)** This repository includes the complete Genesis core, which you can run on your own computer or server. Use the lighthouse ZIP to try the illustration offline. Download the whole repository to host your own world.
+
 ## Try it, then make it yours
 
 1. Follow the ZIP link above and choose **Download raw file** on GitHub. Unzip the archive and open `index.html` in your browser. This works without a Genesis installation.
